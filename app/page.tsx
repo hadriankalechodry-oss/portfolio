@@ -201,9 +201,9 @@ function HeroSection() {
             Hadrian Chodry.
             <br />
             <span className="text-[var(--color-ink-muted)]">
-              Quiet tools for
+              Building quiet yet
             </span>{" "}
-            <span className="text-[var(--color-gold)]">loud&nbsp;power.</span>
+            <span className="text-[var(--color-gold)]">powerful&nbsp;tools.</span>
           </h1>
 
           <p
